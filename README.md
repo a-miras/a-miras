@@ -44,10 +44,10 @@ I'm a Computer Science and Commerce first-year at the **University of Virginia**
 
 ### GitHub Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=a-miras&show_icons=true&theme=radical&hide_border=true&bg_color=141321" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-miras&layout=compact&theme=radical&hide_border=true&bg_color=141321" alt="Top languages" />
+<img height="165" src="https://raw.githubusercontent.com/a-miras/a-miras/output/stats.svg" alt="GitHub stats" />
+<img height="165" src="https://raw.githubusercontent.com/a-miras/a-miras/output/top-langs.svg" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=a-miras&theme=radical&hide_border=true&background=141321" alt="GitHub streak" />
+<img src="https://raw.githubusercontent.com/a-miras/a-miras/output/streak.svg" alt="GitHub streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a-miras/a-miras/output/github-snake-dark.svg" />
